@@ -1,41 +1,71 @@
-# Hello World! I'm Umme Nafisa Anzum Kotha 
+👋 Hello World! I'm Umme Nafisa Anzum Kotha
 
-🎓 **Undergrad Student** at **Bangladesh University of Professionals (BUP)**  
-📚 Studying **Information & Communication Engineering**  
+🎓 Undergraduate Student at Bangladesh University of Professionals (BUP)
+📚 Studying Information & Communication Engineering (ICE)
+💻 Aspiring MERN Stack Developer | Academic Project Enthusiast
 
----
+🌟 About Me
 
-## 🌟 About Me
-✨ Creativity fuels me — whether it’s sketching ideas on paper or debugging lines of code.  
-💡 I enjoy blending **design & logic** to build meaningful projects.  
+I am a passionate Information & Communication Engineering student with a strong interest in full-stack web development and software engineering. I enjoy building scalable, user-focused applications and working on academic and real-world projects that combine clean design with solid logic.
 
----
+I have hands-on experience with Java desktop applications, MERN stack development, and database-driven systems, and I am continuously expanding my skills through projects and self-learning.
 
-## 🛠 Tech Stack  
+🛠️ Technical Skills
+🌐 Full-Stack (MERN)
+🖥 Frontend
 
-### 🖥 Frontend  
-- **Languages:** JavaScript, HTML, CSS  
-- **Frameworks & Libraries:** React, Next.js, Tailwind CSS  
+HTML5, CSS3
 
-### 🗄 Backend  
-- **Languages:** JavaScript 
-- **Frameworks:** Express.js, Next.js  
-- **Databases:** MySQL, MongoDB  
+Tailwind CSS
 
-### 📜 Others  
-- **Languages:** C, C++, Java  
+React, Next.js
 
----
+🔧 Backend & Databases
 
-## 🎨 Fun Fact  
-When I’m not knee-deep in code, you’ll find me:  
-🎨 Drawing | Travelling | Learning
+Node.js, Express.js
 
----
+MongoDB, MySQL
 
-## 🤝 Let’s Connect  
-📧 **Email:** [kothajannat17@gmail.com]  
- 
+REST API Design
 
----
-⭐ *“Code + Creativity = Infinite Possibilities.”*
+🧠 Programming Languages
+
+Java (Desktop Applications – Swing)
+
+JavaScript
+
+Python
+
+C, C++
+
+🐧 Tools & Systems
+
+Git & GitHub
+
+Linux (basic usage & development environment)
+
+VS Code, Eclipse
+
+📌 Academic & Project Interests
+
+Full-Stack Web Development (MERN)
+
+Database Design & Management
+
+Software Engineering & System Design
+
+Desktop Application Development (Java Swing)
+
+🎨 Beyond Coding
+
+When I’m not coding, I enjoy:
+
+✏️ Drawing & creative sketching
+
+✈️ Traveling
+
+📖 Learning new technologies
+
+🤝 Let’s Connect
+
+⭐ "Code + Consistency + Curiosity = Growth"
